@@ -1,0 +1,12 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/kashmirp/banglaxpress-pay
+    - /bin/mkdir -p $DEPLOYPATH
+    - # Copy project files while preserving sensitive and persistent directories
+    - /bin/cp -r .htaccess index.php pp-404.php pp-maintenance.php pp-requirement.php assets pp-content pp-media $DEPLOYPATH/ 2>/dev/null || true
+    - # Ensure preserved directories/files are untouched or synced safely
+    - if [ -f "$DEPLOYPATH/pp-config.php" ]; then echo "pp-config.php preserved"; fi
+    - if [ -d "$DEPLOYPATH/deploy" ]; then echo "deploy/ subdomain folder preserved"; fi
+    - if [ -d "$DEPLOYPATH/pp-media/storage" ]; then echo "pp-media/storage preserved"; fi
+    - if [ -d "$DEPLOYPATH/.well-known" ]; then echo ".well-known preserved"; fi

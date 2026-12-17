@@ -1,0 +1,13 @@
+# Database configuration (sensitive credentials)
+pp-config.php
+
+# Environment variables & local build artifacts
+.env
+.env.local
+.env.*.local
+node_modules/
+dist/
+build/
+.DS_Store
+.vite/
+tsconfig.tsbuildinfo
