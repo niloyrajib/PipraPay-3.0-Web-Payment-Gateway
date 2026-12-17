@@ -1,0 +1,6 @@
+{
+  "name": "PipraPay 3.0 Payment Gateway",
+  "description": "Open-source payment automation system and multi-gateway payment gateway platform.",
+  "request": "Migrate and run PipraPay 3.0 Web Payment Gateway in AI Studio as a modern SaaS management dashboard and checkout simulator.",
+  "capabilities": []
+}
